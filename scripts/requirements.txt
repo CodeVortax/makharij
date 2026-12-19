@@ -1,0 +1,3 @@
+datasets[audio]>=2.19
+soundfile
+numpy
