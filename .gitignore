@@ -1,0 +1,11 @@
+data/raw/
+*.wav
+*.mp3
+__pycache__/
+.venv/
+*.pt
+*.onnx
+*.tflite
+.gradle/
+build/
+local.properties
